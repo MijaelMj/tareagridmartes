@@ -1,0 +1,94 @@
+*{
+    padding: 5px;
+}
+body{
+    background-color: aqua;
+}
+.padre{
+    background-color: red;
+    display: grid;
+    grid-template-areas:"caja1 caja1 caja1"
+                        "caja2 caja3 caja4"
+                        "caja5 caja5 caja6"
+                        "caja5 caja5 caja7"
+                        "caja5 caja5 caja8"
+                        "caja9 caja10 caja11"
+                        "caja9 caja12 caja11";
+    grid-gap: 5px;
+}
+.caja1{
+    background-color: yellow;
+    grid-area: caja1;
+}
+.caja2{
+    background-color: yellow;
+    grid-area: caja2;
+}
+.caja3{
+    background-color: yellow;
+    grid-area: caja3;
+}
+.caja4{
+    background-color: yellow;
+    grid-area: caja4;
+}
+.caja5{
+    background-color: yellow;
+    grid-area: caja5;
+    display: grid;
+    grid-template-columns: 25px 25px 25px 25px 25px;
+    grid-template-rows: 25px 25px 25px 25px 25px 25px;
+    padding-left: 330px;
+}
+.oreja1{
+    background-color: orangered;
+    grid-column: 2/3;
+    grid-row: 1/2;
+    border-radius: 20px;
+}
+.oreja2{
+    background-color: orangered;
+    grid-column: 4/5;
+    grid-row: 1/2;
+    border-radius: 20px;
+}
+.cabeza{
+    background-color: blue;
+    grid-column: 2/5;
+    grid-row: 2/4;
+    border-radius: 50px;
+}
+.cuerpo{
+    background-color: blue;
+    grid-column: 1/6;
+    grid-row: 4/7;
+    border-radius: 50px;
+}
+.caja6{
+    background-color: yellow;
+    grid-area: caja6;
+}
+.caja7{
+    background-color: yellow;
+    grid-area: caja7;
+}
+.caja8{
+    background-color: yellow;
+    grid-area: caja8;
+}
+.caja9{
+    background-color: yellow;
+    grid-area: caja9;
+}
+.caja10{
+    background-color: yellow;
+    grid-area: caja10;
+}
+.caja11{
+    background-color: yellow;
+    grid-area: caja11;
+}
+.caja12{
+    background-color: yellow;
+    grid-area: caja12;
+}
